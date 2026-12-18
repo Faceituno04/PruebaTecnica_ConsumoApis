@@ -1,0 +1,25 @@
+/* Azul del encabezado y de los botones */
+header,
+.nota-redes .btn {
+    background-color: #113f67;
+    color: white;
+}
+
+.nota-autor strong,
+.nota-contenido code {
+    color: #113f67;
+}
+
+.nota-categoria {
+    color: #1aa068;
+}
+
+/* Contenido que viene de la API */
+.nota-contenido img {
+    max-width: 100%;
+    height: auto;
+}
+
+.nota-contenido .highlight__panel {
+    display: none;
+}
